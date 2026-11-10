@@ -119,11 +119,11 @@
  {
   "name" : "RAID",
   "rank" : "A",
-  "deadline" : "2026-04-16T23:59:59-12:00",
-  "notification" : "2026-07-10T23:59:59-12:00",
-  "date" : "2026-10-11",
-  "location" : "Lancaster, UK",
-  "cfp" : "https://raid2026.org/call.html"
+  "deadline" : "",
+  "notification" : "",
+  "date" : "",
+  "location" : "Chicago, IL, US",
+  "cfp" : "https://raid2027.org/"
  },
  {
   "name" : "AsiaCCS",
@@ -213,7 +213,7 @@
   "notification" : "",
   "date" : "2027-09-13",
   "location" : "Vienna, Austria",
-  "cfp" : ""
+  "cfp" : "https://www.esorics2027.org/"
  },
  {
   "name" : "EuroS&P",
@@ -272,10 +272,10 @@
  {
   "name" : "ARES",
   "rank" : "B",
-  "deadline" : "2026-03-02T23:59:59-12:00",
-  "notification" : "2026-05-13T23:59:59-12:00",
-  "date" : "2026-08-24",
-  "location" : "Linköping, Sweden",
+  "deadline" : "",
+  "notification" : "",
+  "date" : "2027-08-24",
+  "location" : "Venice, Italy",
   "cfp" : "https://www.ares-conference.eu/open-calls"
  },
  {
@@ -335,11 +335,11 @@
  {
   "name" : "AfricaCrypt",
   "rank" : "unranked",
-  "deadline" : "2026-03-01T23:59:59-12:00",
-  "notification" : "2026-04-20T23:59:59-12:00",
-  "date" : "2026-07-08",
-  "location" : "Hammamet, Tunisia",
-  "cfp" : "https://www.africacrypt2026.tn/?page_id=106"
+  "deadline" : "2027-01-15T23:59:59-12:00",
+  "notification" : "2027-04-15T23:59:59-12:00",
+  "date" : "2027-07-07",
+  "location" : "Abidjan, Ivory Coast",
+  "cfp" : "https://africacrypt2027.ci/call-for-papers"
  },
  {
   "name" : "CASCADE",
