@@ -308,18 +308,18 @@
  {
   "name" : "SAC",
   "rank" : "B",
-  "deadline" : "",
-  "notification" : "",
-  "date" : "",
+  "deadline" : "2027-02-08T23:59:59-12:00",
+  "notification" : "2027-03-24T23:59:59-12:00",
+  "date" : "2027-08-23",
   "location" : "Victoria, BC, Canada",
   "cfp" : "https://sacworkshop.org/SAC27/"
  },
  {
   "name" : "SAC",
   "rank" : "B",
-  "deadline" : "",
-  "notification" : "",
-  "date" : "",
+  "deadline" : "2027-05-17T23:59:59-12:00",
+  "notification" : "2027-06-30T23:59:59-12:00",
+  "date" : "2027-08-23",
   "location" : "Victoria, BC, Canada",
   "cfp" : "https://sacworkshop.org/SAC27/"
  },
