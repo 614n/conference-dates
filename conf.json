@@ -56,20 +56,20 @@
  {
   "name" : "CCS",
   "rank" : "A*",
-  "deadline" : "2026-01-14T23:59:59-12:00",
+  "deadline" : "",
   "notification" : "",
-  "date" : "2026-11-15",
-  "location" : "The Hague, The Netherlands",
-  "cfp" : "https://www.sigsac.org/ccs/CCS2026/call-for/call-for-papers.html"
+  "date" : "2027-10-11",
+  "location" : "Atlanta, GA, USA",
+  "cfp" : "https://www.sigsac.org/ccs/CCS2027"
  },
  {
   "name" : "CCS",
   "rank" : "A*",
-  "deadline" : "2026-04-29T23:59:59-12:00",
+  "deadline" : "",
   "notification" : "",
-  "date" : "2026-11-15",
-  "location" : "The Hague, The Netherlands",
-  "cfp" : "https://www.sigsac.org/ccs/CCS2026/call-for/call-for-papers.html"
+  "date" : "2027-10-11",
+  "location" : "Atlanta, GA, USA",
+  "cfp" : "https://www.sigsac.org/ccs/CCS2027"
  },
  {
   "name" : "CHES / TCHES",
