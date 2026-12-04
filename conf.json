@@ -209,11 +209,20 @@
  {
   "name" : "ESORICS",
   "rank" : "A",
-  "deadline" : "",
-  "notification" : "",
+  "deadline" : "2027-01-08T23:59:59-12:00",
+  "notification" : "2027-03-10T23:59:59-12:00",
   "date" : "2027-09-13",
   "location" : "Vienna, Austria",
-  "cfp" : "https://www.esorics2027.org/"
+  "cfp" : "https://www.esorics2027.org/call-for/papers"
+ },
+ {
+  "name" : "ESORICS",
+  "rank" : "A",
+  "deadline" : "2027-04-20T23:59:59-12:00",
+  "notification" : "2027-06-12T23:59:59-12:00",
+  "date" : "2027-09-13",
+  "location" : "Vienna, Austria",
+  "cfp" : "https://www.esorics2027.org/call-for/papers"
  },
  {
   "name" : "EuroS&P",
